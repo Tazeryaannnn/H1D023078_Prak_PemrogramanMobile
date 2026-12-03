@@ -36,3 +36,22 @@
 | Halaman Tentang Jualkeun | Halaman Hubungi Kami & Snackbar |
 | :---: | :---: |
 | ![Pertemuan 2 - Basic Info](screenshots/pertemuan2_basic_info.png) | ![Pertemuan 2 - Hubungi Kami](screenshots/pertemuan2_hubungi_kami.png) |
+
+## Pertemuan 3 — Dynamic Lists with Lazy Layouts
+
+### Penjelasan Kode
+
+1. **Model Data (`data/model/Category.kt` & `data/model/Product.kt`):** Menggunakan Kotlin `data class` dengan *Null Safety* (`String?`, `Int?`, `Category?`) untuk struktur data kategori dan produk.
+2. **Data Dummy (`data/dummy/DummyData.kt`):** Membuat objek singleton `DummyData` berisi 3 kategori (*Makanan*, *Minuman*, *Kerajinan*) dan 15 produk UMKM lokal.
+3. **Komponen Item (`ui/screen/DaftarProductScreen.kt`):**
+   * `ProductItemCard`: Kartu produk (`Card`) berisi gambar rasio `1:1`, *badge* kategori di `Alignment.TopEnd`, nama produk, dan harga.
+   * `CategoryItem`: Kartu kategori yang warna latar dan teksnya berubah dinamis sesuai status `isSelected`.
+4. **Lazy Layouts (`LazyRow` & `LazyVerticalGrid`):** `LazyRow` untuk daftar kategori horizontal dan `LazyVerticalGrid(GridCells.Fixed(2))` untuk daftar produk 2 kolom yang terfilter berdasarkan kategori aktif, disertai umpan balik `Toast` saat kartu diklik.
+5. **Pratinjau `@Preview`:** Menambahkan `@Preview` untuk `ProductItemCard`, `CategoryItem` tepat di tengah layar, serta pratinjau `DaftarProdukScreen` mode **Light & Dark Theme**.
+6. **Launcher Activity (`HomeActivity.kt` & `AndroidManifest.xml`):** Menjadikan `HomeActivity` sebagai *Launcher Activity* utama dan menghapus `intent-filter` `MAIN`/`LAUNCHER` dari `MainActivity`.
+
+### Screenshot Pertemuan 3
+
+| Daftar Produk (Light Theme) | Daftar Produk (Dark Theme) | Preview Kategori |
+| :---: | :---: | :---: |
+| ![Pertemuan 3 - Light Theme](screenshots/pertemuan3_light.png) | ![Pertemuan 3 - Dark Theme](screenshots/pertemuan3_dark.png) | ![Pertemuan 3 - Preview Kategori](screenshots/pertemuan3_preview_kategori.png) |
