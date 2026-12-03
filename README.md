@@ -16,9 +16,10 @@
 2. **Fungsi `@Composable LayoutTentangJualan()` (`MainActivity.kt`):** Menyusun tampilan tentang aplikasi Jualkeun menggunakan `Column`, `Box` (`CircleShape`), `Text`, `Spacer`, dan `Row` dengan `Modifier.weight(1f)` serta `Modifier.weight(2f)`.
 3. **Lifecycle `onCreate()`:** Mengaktifkan `enableEdgeToEdge()` dan merender UI di dalam blok `setContent { JualanTheme { Scaffold { ... } } }`.
 
-### Screenshot Pertemuan 1
+### 
+<img width="268" height="312" alt="WhatsApp Image 2026-12-04 at 04 15 46" src="https://github.com/user-attachments/assets/b8f86967-0363-4996-a043-8ce37d0520a7" />
+<img width="610" height="1356" alt="WhatsApp Image 2026-12-04 at 04 15 46(1)" src="https://github.com/user-attachments/assets/1be2bab0-fd5d-4a0e-bfff-5e7d7c2d888a" />
 
-*(Gunakan screenshot Pertemuan 1 yang sudah ada sebelumnya di repositori ini.)*
 
 ## Pertemuan 2 — Material Design 3: Components & Forms
 
