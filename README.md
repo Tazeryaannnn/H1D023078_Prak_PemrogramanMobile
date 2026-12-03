@@ -71,3 +71,19 @@
 | Daftar Produk & Menu Action | Detail Produk | Form Hubungi Kami |
 | :---: | :---: | :---: |
 | ![Pertemuan 4 - Daftar Produk](screenshots/pertemuan4_daftar_produk.png) | ![Pertemuan 4 - Detail Produk](screenshots/pertemuan4_detail_produk.png) | ![Pertemuan 4 - Hubungi Kami](screenshots/pertemuan4_hubungi_kami.png) |
+
+## Pertemuan 5 — Networking & Architecture (Retrofit, MVVM & Coil)
+
+### Penjelasan Kode
+
+1. **Penghapusan Dummy Data & Konstanta (`util/JualanConstants.kt`):** Menghapus package `data.dummy` (pastikan folder `data/dummy` dihapus dari proyek lokal saat memperbarui dari Pertemuan 4) dan menambahkan singleton `JualanConstants` dengan `BASE_URL = "https://pemmob-if.web.app/"`.
+2. **Izin Internet & Dependensi (`AndroidManifest.xml`, `libs.versions.toml`, `app/build.gradle.kts`):** Menambahkan izin `INTERNET` serta dependensi Retrofit, Gson Converter, Coil Compose, dan Lifecycle ViewModel Compose.
+3. **Layer Network (`network/ApiInterface.kt`):** Mendefinisikan `ApiInterface` (`@GET("data/categories.json")` & `@GET("data/products.json")` sebagai `suspend fun`) dan singleton `ApiClient` (`by lazy`).
+4. **Arsitektur MVVM & StateFlow (`ui/viewmodel/ProductViewModel.kt`):** Mendefinisikan `sealed interface ProductUiState` (`Loading`, `Success`, `Error`) dan `ProductViewModel` dengan `MutableStateFlow` / `StateFlow` serta pemetaan kategori produk di `viewModelScope.launch`.
+5. **Integrasi ViewModel & Coil (`DaftarProductScreen.kt`, `DetailProductScreen.kt`, `HomeActivity.kt`):** Menggunakan `collectAsState()` dan percabangan `when (val state = uiState)`, mengganti gambar lokal menjadi `AsyncImage` dari Coil (`"${BASE_URL}img/${product.img}"`), serta membagikan satu instance `ProductViewModel` dari `HomeActivity`.
+
+### Screenshot Pertemuan 5
+
+| Daftar Produk (Live API & Coil) | Detail Produk (Live API & Coil) |
+| :---: | :---: |
+| ![Pertemuan 5 - Daftar Produk API](screenshots/pertemuan5_daftar_produk.png) | ![Pertemuan 5 - Detail Produk API](screenshots/pertemuan5_detail_produk.png) |

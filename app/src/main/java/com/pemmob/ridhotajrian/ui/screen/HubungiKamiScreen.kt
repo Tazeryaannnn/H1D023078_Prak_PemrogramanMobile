@@ -1,4 +1,4 @@
-                                                                                                                                                                                                      package com.pemmob.ridhotajrian.ui.screen
+package com.pemmob.ridhotajrian.ui.screen
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
