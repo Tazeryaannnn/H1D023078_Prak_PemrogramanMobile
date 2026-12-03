@@ -36,4 +36,6 @@
 
 | Halaman Tentang Jualkeun | Halaman Hubungi Kami & Snackbar |
 | :---: | :---: |
-| ![Pertemuan 2 - Basic Info](screenshots/pertemuan2_basic_info.png) | ![Pertemuan 2 - Hubungi Kami](screenshots/pertemuan2_hubungi_kami.png) |
+| ![Pertemuan 2 - Basic Info](<img width="610" height="1356" alt="WhatsApp Image 2026-12-04 at 03 59 52" src="https://github.com/user-attachments/assets/2a102973-f7b1-4403-bebe-dbb9e446859e" />
+) | ![Pertemuan 2 - Hubungi Kami](<img width="1220" height="2712" alt="WhatsApp Image 2026-12-04 at 03 59 53" src="https://github.com/user-attachments/assets/fc753cc7-48ef-406e-9e1d-2c887b4033c8" />
+) |
