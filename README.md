@@ -55,3 +55,19 @@
 | Daftar Produk (Light Theme) | Daftar Produk (Dark Theme) | Preview Kategori |
 | :---: | :---: | :---: |
 | ![Pertemuan 3 - Light Theme](screenshots/pertemuan3_light.png) | ![Pertemuan 3 - Dark Theme](screenshots/pertemuan3_dark.png) | ![Pertemuan 3 - Preview Kategori](screenshots/pertemuan3_preview_kategori.png) |
+
+## Pertemuan 4 — Recomposition dan UI Lifecycle
+
+### Penjelasan Kode
+
+1. **Izin Akses Media (`AndroidManifest.xml`):** Menambahkan `READ_EXTERNAL_STORAGE` (`maxSdkVersion="32"`) dan `READ_MEDIA_IMAGES`.
+2. **State Hoisting & Form Interaktif (`ui/screen/HubungiKamiScreen.kt`):** Memisahkan `HubungiKamiScreen` (stateful) dan `StatelessFormHubungiKami` (stateless) dengan pola **UDF**, `rememberSaveable`, validasi reaktif (`isEmailValid`, `isMessageValid`, `isFormValid`), `ExposedDropdownMenuBox`, `PickVisualMedia` (PhotoPicker), tampilan konfirmasi file kondisional, dan `Checkbox`.
+3. **Search Bar, Simulasi Asinkron & Menu Action (`ui/screen/DaftarProductScreen.kt`):** Memisahkan `DaftarProdukScreen` dan `StatelessDaftarProduct`, menambahkan `OutlinedTextField` pencarian, `LaunchedEffect(selectedCategoryId, searchQuery)` dengan `delay(1000)` untuk simulasi loading, serta menu titik tiga (`MoreVert`) dengan `DropdownMenu` ke **Hubungi Kami**.
+4. **Halaman Detail Produk (`ui/screen/DetailProductScreen.kt`):** Menerapkan pemisahan stateful (`DetailProductScreen` + `LaunchedEffect` 1000ms) dan stateless (`StatelessDetailProduct`) lengkap dengan pengatur jumlah beli (`-`/`+`) dan tombol **Tambah ke Keranjang** (`Toast`).
+5. **Navigasi Berparameter (`HomeActivity.kt`):** Menghubungkan 3 rute di `NavHost`: `"daftar_produk"`, `"detail/{productId}"` (`NavType.IntType`), dan `"hubungi_kami"`.
+
+### Screenshot Pertemuan 4
+
+| Daftar Produk & Menu Action | Detail Produk | Form Hubungi Kami |
+| :---: | :---: | :---: |
+| ![Pertemuan 4 - Daftar Produk](screenshots/pertemuan4_daftar_produk.png) | ![Pertemuan 4 - Detail Produk](screenshots/pertemuan4_detail_produk.png) | ![Pertemuan 4 - Hubungi Kami](screenshots/pertemuan4_hubungi_kami.png) |
